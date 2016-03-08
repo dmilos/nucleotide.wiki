@@ -1,5 +1,23 @@
 #Minimal
 
+SConstruct
+
+~~~Python
+import nucleotide
+
+#make setting
+settings = nucleotide.Settings( )
+
+#Accumulate 
+# Nothing to accumulate. This is minimal
+
+# Call
+product = SConscript('./SConscript', exports=[ 'settings' ] )
+
+#Make it defualt
+Default( product )
+~~~
+
 SConscript
   ~~~python
 import nucleotide
@@ -21,24 +39,6 @@ program = envProgram.Program( target =  'main' + envProgram['PROGSUFFIX'], sourc
 
 # ... and return!
 Return( 'program' )
-~~~
-
-SConstruct
-
-~~~Python
-import nucleotide
-
-#make setting
-settings = nucleotide.Settings( )
-
-#Accumulate 
-# Nothing to accumulate. This is minimal
-
-# Call
-product = SConscript('./SConscript', exports=[ 'settings' ] )
-
-#Make it defualt
-Default( product )
 ~~~
 
 main.cpp
