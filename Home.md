@@ -7,5 +7,5 @@ Start using Nucleotide by simple examples:
 * [Set Run Time Library](Set RTL). 
 
 Adjust Warning appearance:
-* [Set Warning Unused Variable] ( Suppress )
-* [Set Warning   Return reference] (Promote to error)
+* [Suppress] (Set Warning Unused Variable).
+* [Promote to error] (Set Warning Return Reference).
