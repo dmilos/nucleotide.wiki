@@ -2,7 +2,7 @@
 
 
 Start using Nucleotide by simple example
- [Set Program Database ](Simple PDB).
- [Set Run Time Type Information]( Simple RTTI).
- [Set Run Time Library](Simple RTL).
+ [Set Program Database ](Set PDB).
+ [Set Run Time Type Information](Set RTTI).
+ [Set Run Time Library](Set RTL).
 
