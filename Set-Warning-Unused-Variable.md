@@ -1,6 +1,6 @@
 #Set Warning - Unused Variable
 
-**Note: This will suppress appearance of warning 'Unused Variable' **
+**Note: This will suppress appearance of warning 'Unused Variable'**
 
 SConscript
 
