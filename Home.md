@@ -1,5 +1,8 @@
 #Welcome to the nucleotide wiki!
 
-[Simple example](Simple example) to start using nucleotide.
 
-Here is how to [Install](Install) project.
+Start using Nucleotide by simple example
+ [Simple PDB](Set Program Database).
+ [Simple RTTI](Set Run Time Type Information).
+ [Simple RTL](Set Run Time Library).
+
