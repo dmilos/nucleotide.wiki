@@ -10,13 +10,14 @@ import nucleotide
 settings = nucleotide.Settings()
 
 #Accumulate architecture
-settings.accumulate( 'architecture' , { 'name' :  ARGUMENTS.get( 'architecture',   'i386'  )  } )
+settings.set_custom( 'architecture' ,            ARGUMENTS.get( 'architecture',   'i386'  )      )
+settings.accumulate( 'architecture' , { 'name' : settings.get_custom( 'architecture' )  } )
 
 # Call
 product = SConscript('./SConscript', exports=[ 'settings' ] )
 
 #Make it defualt
-Default( product )
+Default( product ) 
 ~~~
 
 SConscript
