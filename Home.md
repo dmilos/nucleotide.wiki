@@ -8,4 +8,4 @@ Start using Nucleotide by simple examples:
 
 Adjust Warning appearance:
 * [Set Warning Unused Variable] ( Suppress )
-* [Set Warning Return reference] (Promote to error)
+* [Set Warning   Return reference] (Promote to error)
