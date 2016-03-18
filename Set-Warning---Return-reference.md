@@ -1,4 +1,4 @@
-#Set RTTI - Minimal example
+#Set Warning - Return reference
 
 **Note: This project will fail to compile! And that it's purpose**
 
