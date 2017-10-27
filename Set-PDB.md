@@ -1,4 +1,4 @@
-#Set PDB - Minimal example
+# Set PDB - Minimal example
 
 SConscript
 
